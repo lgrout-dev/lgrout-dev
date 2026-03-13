@@ -3,15 +3,15 @@
 🎓 First-year Bachelor AI student at CESI
 
 💻 I currently build Python projects in:
-*machine learning
-*computer vision
-*data analysis
+* machine learning
+* computer vision
+* data analysis
 
 🎯 My goal is to build strong GitHub projects and find an apprenticeship in AI.
 
 ## 🚀 Current projects
-*Housing Price Prediction
-*Face Mask Detection
+* Housing Price Prediction
+* Face Mask Detection
 
 ## 🛠 Tech
 Python • SQL • OOP • Machine Learning • Web Development
