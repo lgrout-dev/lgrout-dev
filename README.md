@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Louis
 
-<!--
-**lgrout-dev/lgrout-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year Bachelor AI student at CESI.
 
-Here are some ideas to get you started:
+I currently work on Python projects in:
+*machine learning
+*computer vision
+*data analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My goal is to build strong GitHub projects and find an apprenticeship in AI.
+
+## Current projects
+*Housing Price Prediction
+*Face Mask Detection
+
+## Tech
+Python • SQL • OOP • Machine Learning • Web Development
