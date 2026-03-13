@@ -1,17 +1,17 @@
-# Hi, I'm Louis
+# Hi, I'm Louis 👋
 
-First-year Bachelor AI student at CESI.
+🎓 First-year Bachelor AI student at CESI
 
-I currently work on Python projects in:
+💻 I currently build Python projects in:
 *machine learning
 *computer vision
 *data analysis
 
-My goal is to build strong GitHub projects and find an apprenticeship in AI.
+🎯 My goal is to build strong GitHub projects and find an apprenticeship in AI.
 
-## Current projects
+## 🚀 Current projects
 *Housing Price Prediction
 *Face Mask Detection
 
-## Tech
+## 🛠 Tech
 Python • SQL • OOP • Machine Learning • Web Development
