@@ -1,6 +1,6 @@
 # Hi, I'm Louis 👋
 
-🎓 First-year Bachelor AI student at CESI
+🎓 Second-year Bachelor AI student at CESI
 
 💻 I currently build Python projects in:
 * machine learning
