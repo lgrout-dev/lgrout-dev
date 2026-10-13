@@ -12,6 +12,7 @@
 ## 🚀 Current projects
 * Housing Price Prediction
 * Face Mask Detection
+* Customer Churn Dashboard
 
 ## 🛠 Tech
 Python • SQL • OOP • Machine Learning • Web Development
